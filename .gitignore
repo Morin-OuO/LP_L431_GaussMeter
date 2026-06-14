@@ -1,0 +1,51 @@
+# ============
+# Build Output
+# ============
+MDK-ARM/L431/
+MDK-ARM/*.lst
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+
+# ============
+# User Preferences (do not share)
+# ============
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+
+# ============
+# JLink / debugger logs
+# ============
+MDK-ARM/JLink*.log
+MDK-ARM/JLinkSettings.ini
+
+# ============
+# Python cache
+# ============
+tools/__pycache__/
+tools/.backup/
+
+# ============
+# Backup files
+# ============
+*.bak
+*.backup
+
+# ============
+# Error logs
+# ============
+hs_err_pid*.log
+*.dmp
+
+# ============
+# VS Code (user-specific)
+# ============
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
+# ============
+# OS files
+# ============
+Thumbs.db
+.DS_Store
